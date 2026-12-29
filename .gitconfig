@@ -1,3 +1,5 @@
 [user]
 	name = Raghav Chauhan
 	email = chauhan.raghav2020@gmail.com
+[init]
+	defaultBranch = main
